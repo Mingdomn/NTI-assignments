@@ -13,7 +13,6 @@ int main(void) {
 	memset(buf, '*', sizeof(buf) - 1);
 	for (int i = 1; i <= BASE_SIZE; i += 2) {
 		printf("%*s", (BASE_SIZE - i) / 2, "");
-		printf("%*s", i, bufp - i);
-		printf("%*s\n", (BASE_SIZE - i) / 2, "");
+		printf("%*s\n", i, bufp - i);
 	}
 }
